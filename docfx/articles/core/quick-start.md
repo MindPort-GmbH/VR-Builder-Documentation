@@ -52,7 +52,7 @@ In Unity 6.6 or later, open **Edit > Project Settings > VR Builder > Process Edi
 - Use **Steps > Add Special Step** for a Step Group, End Chapter, Parallel Execution, or Pro Random Branch. After selecting an End Chapter Step with **Inspect Step**, use **Steps > Chapter Destination** to choose its next chapter. For Parallel Execution, use **Add Parallel Path** and **Optional Paths** in the same menu.
 - Select **Save Process** to write the applied changes. If the process changed on disk, choose to reload it, cancel, or overwrite it with the loaded process.
 
-Each Apply action has a process Undo command. **Chapter > Reload Chapter from Process** rebuilds the graph and discards unapplied canvas changes. In Play Mode, the active Step is highlighted when its chapter is open. Use the classic Process Editor to remove populated composite Steps, change chapter structure, or edit the connections of an unsupported add-on Step.
+Each Apply action has a process Undo command. When leaving a chapter with unapplied canvas changes, choose **Keep Editing** to apply and save the changes, or **Discard Canvas Changes** to continue. **Chapter > Reload Chapter from Process** rebuilds the graph and discards unapplied canvas changes. In Play Mode, the active Step is highlighted when its chapter is open. Use the classic Process Editor to remove populated composite Steps, change chapter structure, or edit the connections of an unsupported add-on Step.
 
 #### Chapters view
 On the left, there is a list of chapters. Every chapter is a separate section of the process. They are useful to separate a process in its logical steps and avoid too much clutter in a single graph. 
