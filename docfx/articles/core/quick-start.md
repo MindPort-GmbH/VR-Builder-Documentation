@@ -40,6 +40,19 @@ The process editor lets you design the process of your VR application. You can o
 
 ![Process editor](images/workflow-editor.png)
 
+#### Experimental Graph Toolkit Process Editor
+
+In Unity 6.6 or later, open **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Open the process from the usual VR Builder menu. Clear the checkbox to return to the classic Process Editor.
+
+- Use **Chapter** to open a chapter, including a Step Group or a parallel path. The list shows the chapter's location in the process.
+- Use **Inspect Step** to open a Step in the configured VR Builder Step Inspector. The separate **Step Inspector** setting chooses the inspector interface.
+- Drag nodes and select **Apply Layout** to update their positions. Edit **Step name** in the Graph Toolkit inspector and select **Apply Step Names** to rename a Step.
+- Connect or disconnect the start port or an existing transition and select **Apply Connections**. VR Builder retains transition order and conditions. For supported Pro Random Branch nodes, the ports show relative weights. Edit those weights in the Step Inspector.
+- Use **Steps > Add Step** and **Steps > Delete Step** for standard Steps. The delete command confirms the selected Step before removing it.
+- Select **Save Process** to write the applied changes. If the process changed on disk, choose to reload it, cancel, or overwrite it with the loaded process.
+
+Each Apply action has a process Undo command. **Chapter > Reload Chapter from Process** rebuilds the graph and discards unapplied canvas changes. Use the classic Process Editor to create or remove special Step types, change chapter structure, or edit the connections of an unsupported add-on Step.
+
 #### Chapters view
 On the left, there is a list of chapters. Every chapter is a separate section of the process. They are useful to separate a process in its logical steps and avoid too much clutter in a single graph. 
 
