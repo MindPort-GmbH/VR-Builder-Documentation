@@ -42,10 +42,10 @@ The process editor lets you design the process of your VR application. You can o
 
 #### Experimental Graph Toolkit Process Editor
 
-In Unity 6.6 or later, open **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Open the process from the usual VR Builder menu. Clear the checkbox to return to the classic Process Editor.
+In Unity `6000.6.0f1` or later, open **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Open the process from the usual VR Builder menu. Clear the checkbox to return to the classic Process Editor.
 
-- Use **Chapter** to open a chapter, including a Step Group or a parallel path. The list shows the chapter's location in the process. In Unity `6000.6.11f1`, each chapter remembers its pan and zoom for the current editor session.
-- Use **Inspect Step** to open a Step in the configured VR Builder Step Inspector. **Inspect Step > Search Process…** searches across the whole process, including nested chapters. The separate **Step Inspector** setting chooses the inspector interface.
+- Use **Chapter** to open a chapter, including a Step Group or a parallel path. The list shows the chapter's location in the process. When native viewport integration is available, each chapter remembers its pan and zoom for the current editor session.
+- Select a Step on the canvas or use **Inspect Step** to open it in the configured VR Builder Step Inspector. **Inspect Step > Search Process…** searches across the whole process, including nested chapters. The separate **Step Inspector** setting chooses the inspector interface. Use **Inspect Step** when native canvas selection is unavailable.
 - Drag nodes and select **Apply Layout** to update their positions. Edit **Step name** in the Graph Toolkit inspector and select **Apply Step Names** to rename a Step.
 - Connect or disconnect the start port or an existing transition and select **Apply Connections**. VR Builder retains transition order and conditions. For supported Pro Random Branch nodes, the ports show relative weights. Edit those weights in the Step Inspector.
 - Use **Steps > Add Step** and **Steps > Delete Step** for standard Steps. The delete command confirms the selected Step before removing it.
