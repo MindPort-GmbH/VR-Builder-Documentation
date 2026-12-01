@@ -42,20 +42,9 @@ The process editor lets you design the process of your VR application. You can o
 
 #### Experimental Graph Toolkit Process Editor
 
-In Unity `6000.6.0f1` or later, open **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Open the process from the usual VR Builder menu. Clear the checkbox to return to the classic Process Editor.
+In Unity `6000.6.0f1` or later, go to **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Then open the Process Editor as usual.
 
-- Use **Chapter** to open a top-level chapter. The navigation bar has a **Chapters** toggle for the resizable panel. The panel shows the active chapter, Step Groups, and the paths under each Parallel Execution Step. You can also select **Open Group** or a path directly on its node. Optional paths are marked. Select an ancestor in the breadcrumb bar to return to it. Each chapter remembers its pan and zoom for the current editor session when native viewport integration is available.
-- Select a Step on the canvas to open it in the configured VR Builder Step Inspector. The separate **Step Inspector** setting chooses that inspector interface. Use **Search Process…** on the toolbar to find and open a Step anywhere in the process, including nested chapters.
-- Use the menu in the **Chapters** panel to rename the process or add a chapter. Right-click a main chapter to duplicate, reorder, or delete it. Duplicating a chapter also copies Sticky Notes and Placemats in its nested graphs. If an End Chapter node outside the chapter being deleted targets it, choose a replacement before confirming deletion.
-- Expand **Connection overview** below the chapter list to see incoming and outgoing chapter connections. If the MiniMap covers the overview, collapse the MiniMap or resize the panel.
-- Drag nodes to change their positions. Edit **Step name** and **Step description** in the Graph Inspector. You can also rename a Step in the VR Builder Step Inspector and see its updated name on the canvas.
-- Connect or disconnect the start port or an existing transition. VR Builder retains transition order and conditions. For supported Pro Random Branch nodes, the ports show relative weights. Edit those weights in the Step Inspector.
-- Right-click an empty area of the canvas and choose **Add Step** or **Add Special Step** to place a node there. Special Steps include Step Group, End Chapter, Parallel Execution, and Pro Random Branch when Pro is installed. A standard Step has an input and a transition output. The chapter's Start node is created automatically.
-- To delete a Step, select it and press **Delete** or use its context menu. Deleting a Step Group or Parallel Execution also deletes its contents. Use **Undo** to restore them.
-- Use **Chapter Destination** on an End Chapter node to choose the next chapter. Right-click a Parallel Execution node and choose **Add Parallel Path** to add a path. Use the **Optional** checkbox next to a path on the node to change whether it is required.
-- Select **Save Process** to apply pending layout, name, and connection edits and save both the process file and the current graph cache. If the process changed on disk, choose to reload it, cancel, or overwrite it with the loaded process and pending edits.
-
-When you switch chapters in Edit Mode, the editor automatically applies pending edits and saves the process file and graph cache. A failed save keeps the current chapter and its edits open. In Play Mode, the active Step is highlighted when its chapter is open. Use the classic Process Editor to edit the connections of an unsupported add-on Step.
+See `Assets/MindPort/VR Builder/GraphToolkit Intermediate Files/ReadMe.md` in your Unity project for details about the intermediate graph files, including where Sticky Notes and Placemats are stored.
 
 #### Chapters view
 On the left, there is a list of chapters. Every chapter is a separate section of the process. They are useful to separate a process in its logical steps and avoid too much clutter in a single graph. 
