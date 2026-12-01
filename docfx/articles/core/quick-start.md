@@ -40,6 +40,12 @@ The process editor lets you design the process of your VR application. You can o
 
 ![Process editor](images/workflow-editor.png)
 
+#### Experimental Graph Toolkit Process Editor
+
+In Unity `6000.6.0f1` or later, go to **Edit > Project Settings > VR Builder > Process Editor** and enable **Use Graph Toolkit Process Editor (experimental)**. Then open the Process Editor as usual.
+
+See `Assets/MindPort/VR Builder/GraphToolkit Intermediate Files/ReadMe.md` in your Unity project for details about the intermediate graph files, including where Sticky Notes and Placemats are stored.
+
 #### Chapters view
 On the left, there is a list of chapters. Every chapter is a separate section of the process. They are useful to separate a process in its logical steps and avoid too much clutter in a single graph. 
 
